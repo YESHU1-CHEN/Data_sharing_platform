@@ -1,0 +1,33 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"path": "../../../../../log/idc"
+		},
+		{
+			"path": "../../../../../tmp/idc"
+		},
+		{
+			"path": "../../../../../idcdata"
+		},
+		{
+			"path": "../../../../../tmp/ftpputest"
+		},
+		{
+			"path": "../../../project"
+		},
+		{
+			"path": "../../../../../tmp/tcpgetest"
+		},
+		{
+			"path": "../../../../../tmp/tcpputest"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"ostream": "cpp"
+		}
+	}
+}

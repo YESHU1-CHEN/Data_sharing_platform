@@ -1,0 +1,23 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "/usr/include/**",
+                "/usr/local/include/**",
+                "/opt/rh/devtoolset-9/root/usr/include/c++/9/**",
+                "/opt/rh/devtoolset-9/root/usr/include/c++/9/x86_64-redhat-linux/**",
+                "/oracle/home/rdbms/public",
+                "/home/mysql/project-test/public",
+                "${workspaceFolder}/public/db/oracle"
+            ],
+            "defines": [],
+            "compilerPath": "/opt/rh/devtoolset-9/root/usr/bin/g++",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "linux-gcc-x64"
+        }
+    ],
+    "version": 4
+}
